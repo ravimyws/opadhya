@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hover Test</title>
+  <style>
+    .word_overlay {
+      position: absolute;
+      border: 2px solid green;
+      visibility:hidden;
+    }
+
+    .word_overlay:hover {
+     visibility:block;
+    }
+  </style>
+</head>
+<body>
+hi
+<div style="left: 176px;top: 220px;border: 2px solid red;position: relative;width:100%">
+  <div class="word_overlay" style="left: 176px; top: 221px; width: 37px; height: 16px;">మరి,</div>
+  <div class="word_overlay" style="left: 226px; top: 220px; width: 64px; height: 16px;">ఇలాంటి</div>
+  <div class="word_overlay" style="left: 303px; top: 221px; width: 75px; height: 15px;">కాళిదాసు</div>
+</div>
+</body>
+</html>
